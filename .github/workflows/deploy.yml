@@ -6,8 +6,8 @@ on:
     branches: [main]
   # Cada noche, para actualizar el chiste del día
   schedule:
-    - cron: "5 22 * * *"
-    - cron: "5 23 * * *"
+    # 00:05 UTC: siempre después de medianoche en Madrid (01:05/02:05)
+    - cron: "5 0 * * *"
   # Para lanzarlo a mano desde la pestaña Actions
   workflow_dispatch:
 
